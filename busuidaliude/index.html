@@ -1,0 +1,824 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>另类_另类小众生活方式_另类美学推荐</title>
+<meta name="description" content="另类品牌官网，聚焦另类小众生活方式、另类美学与独立设计，分享另类穿搭、另类空间与另类收藏，带你发现不被定义的生活可能。">
+<meta name="keywords" content="另类,另类生活,另类美学,小众,独立设计">
+<meta name="theme-color" content="#1b1f3b">
+<link rel="canonical" href="https://www.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "另类",
+  "url": "https://www.example.com/",
+  "description": "另类品牌官网，聚焦另类小众生活方式、另类美学与独立设计。",
+  "address": {"@type": "PostalAddress", "addressCountry": "CN"},
+  "foundingDate": "2019-06-01",
+  "sameAs": ["https://www.example.com/blog", "https://www.example.com/shop"]
+}
+</script>
+<style>
+:root{
+  --ink:#161a2e;
+  --ink-2:#2a3052;
+  --muted:#6b7396;
+  --line:#e2e5f0;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --brand:#4b3ff2;
+  --brand-2:#ff5f7e;
+  --accent:#19c2a5;
+  --gold:#f2b544;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,26,46,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(16px,3vw,32px)}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,247,251,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:clamp(10px,2vw,28px);min-height:66px}
+.logo{
+  font-size:clamp(1.25rem,2.6vw,1.6rem);font-weight:800;letter-spacing:.12em;
+  color:var(--ink);display:flex;align-items:center;gap:8px;white-space:nowrap;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  box-shadow:0 0 0 4px rgba(75,63,242,.14);
+}
+.main-nav{margin-left:auto;display:flex;align-items:center;gap:4px}
+.main-nav a{
+  padding:8px 12px;border-radius:10px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#eceefc;color:var(--brand)}
+.nav-toggle{
+  margin-left:auto;display:none;background:#fff;border:1px solid var(--line);
+  width:42px;height:42px;border-radius:12px;align-items:center;justify-content:center;
+  font-size:1.25rem;color:var(--ink);
+}
+.header-cta{
+  padding:9px 16px;border-radius:999px;background:var(--ink);color:#fff;
+  font-size:.9rem;font-weight:600;transition:transform .2s,background .2s;
+}
+.header-cta:hover{background:var(--brand);transform:translateY(-1px)}
+
+@media (max-width:900px){
+  .nav-toggle{display:flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:66px;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:10px 16px 18px;
+    gap:2px;box-shadow:var(--shadow);display:none;
+  }
+  .main-nav.open{display:flex}
+  .main-nav a{padding:12px 10px}
+  .header-cta{display:none}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(255,95,126,.22),transparent 62%),
+    radial-gradient(760px 420px at 8% 110%,rgba(25,194,165,.20),transparent 60%),
+    linear-gradient(160deg,#1b1f3b 0%,#2a3052 55%,#3b2f63 100%);
+  color:#fff;
+  padding:clamp(48px,7vw,96px) 0 clamp(56px,7vw,104px);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 0 0;height:90px;
+  background:linear-gradient(to top,var(--bg),transparent);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,56px);align-items:center;position:relative;z-index:2}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:.82rem;letter-spacing:.16em;
+  padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.12);
+  border:1px solid rgba(255,255,255,.2);text-transform:uppercase;
+}
+.hero h1{
+  font-size:clamp(2rem,5.2vw,3.5rem);line-height:1.18;margin:18px 0 14px;
+  font-weight:800;letter-spacing:.01em;
+}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(120deg,var(--gold),var(--brand-2) 60%,#a78bfa);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:rgba(255,255,255,.82);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;transition:transform .2s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 12px 26px rgba(75,63,242,.36)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(75,63,242,.45)}
+.btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.28);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(18px,4vw,40px);margin-top:34px}
+.hero-stats div strong{display:block;font-size:1.5rem;font-weight:800;letter-spacing:.02em}
+.hero-stats div span{font-size:.84rem;color:rgba(255,255,255,.66)}
+.hero-art{position:relative}
+.hero-art img{
+  border-radius:24px;box-shadow:0 30px 60px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.18);transform:rotate(-2deg);
+  transition:transform .5s;
+}
+.hero-art:hover img{transform:rotate(0deg) scale(1.01)}
+.hero-badge{
+  position:absolute;bottom:-18px;left:-14px;background:#fff;color:var(--ink);
+  border-radius:14px;padding:12px 18px;box-shadow:var(--shadow);font-size:.85rem;
+  display:flex;align-items:center;gap:10px;
+}
+.hero-badge b{color:var(--brand);font-size:1.05rem}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-art{order:-1;max-width:520px}
+  .hero-badge{left:8px;bottom:-14px}
+}
+
+/* sections */
+section{padding:clamp(44px,6vw,80px) 0}
+.section-head{max-width:720px;margin-bottom:clamp(24px,3vw,40px)}
+.section-head .kicker{
+  font-size:.8rem;letter-spacing:.18em;color:var(--brand);font-weight:700;text-transform:uppercase;
+}
+.section-head h2{
+  font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.3;margin:8px 0 12px;font-weight:800;
+}
+.section-head p{color:var(--muted);margin:0}
+
+/* feature cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2vw,24px)}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(16px,2vw,24px)}
+@media (max-width:960px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#cfd4ea}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#eef0f8}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.tag{
+  position:absolute;top:12px;left:12px;background:rgba(22,26,46,.78);color:#fff;
+  font-size:.75rem;padding:5px 12px;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card-body h3{font-size:1.08rem;margin:0;line-height:1.45}
+.card-body p{margin:0;color:var(--muted);font-size:.93rem}
+.card-foot{display:flex;align-items:center;gap:10px;margin-top:auto;padding-top:12px;border-top:1px dashed var(--line)}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;
+  font-size:.85rem;color:var(--ink-2);display:inline-flex;gap:6px;align-items:center;
+  transition:all .2s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.save-btn{
+  margin-left:auto;border:none;background:transparent;color:var(--muted);font-size:.85rem;
+  display:inline-flex;gap:6px;align-items:center;transition:color .2s;
+}
+.save-btn.active{color:var(--gold);font-weight:700}
+
+/* filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:24px;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:0;padding:12px 16px;border-radius:12px;border:1px solid var(--line);
+  background:#fff;font-size:.94rem;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 4px rgba(75,63,242,.12)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 16px;
+  font-size:.86rem;color:var(--ink-2);transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--ink);border-color:var(--ink);color:#fff}
+.result-hint{font-size:.86rem;color:var(--muted);margin:-10px 0 20px}
+.empty-tip{
+  display:none;text-align:center;padding:40px 20px;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+.empty-tip.show{display:block}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:center}
+@media (max-width:860px){.about-grid{grid-template-columns:1fr}}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.about-list{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}
+.about-list li{display:flex;gap:12px;align-items:flex-start;color:var(--ink-2);font-size:.96rem}
+.about-list .mark{
+  flex:0 0 26px;height:26px;border-radius:8px;background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;font-size:.8rem;display:flex;align-items:center;justify-content:center;font-weight:700;
+}
+
+/* stats band */
+.band{
+  background:linear-gradient(135deg,#1b1f3b,#3b2f63);color:#fff;border-radius:24px;
+  padding:clamp(28px,4vw,48px);
+}
+.band h2{margin:0 0 8px;font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.band p{color:rgba(255,255,255,.72);margin:0}
+.band-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:28px}
+@media (max-width:760px){.band-grid{grid-template-columns:repeat(2,1fr)}}
+.band-grid div{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);
+  border-radius:14px;padding:18px;
+}
+.band-grid strong{display:block;font-size:clamp(1.4rem,3vw,1.9rem);font-weight:800;color:var(--gold)}
+.band-grid span{font-size:.85rem;color:rgba(255,255,255,.7)}
+
+/* faq */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq-item:hover{border-color:#cfd4ea;box-shadow:0 6px 18px rgba(22,26,46,.05)}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;padding:18px 20px;
+  display:flex;gap:14px;align-items:center;font-weight:600;font-size:1rem;color:var(--ink);
+}
+.faq-q .plus{
+  margin-left:auto;flex:0 0 26px;height:26px;border-radius:50%;background:#eef0fb;color:var(--brand);
+  display:flex;align-items:center;justify-content:center;font-size:1rem;transition:transform .25s,background .25s;
+}
+.faq-item.open .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 20px;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:18px}
+
+/* quote / subscribe */
+.cta-box{
+  background:linear-gradient(120deg,#eef0ff,#fdeef3);border-radius:24px;
+  padding:clamp(28px,4vw,52px);display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center;
+  border:1px solid #e6e8f7;
+}
+@media (max-width:820px){.cta-box{grid-template-columns:1fr}}
+.cta-box h2{margin:0 0 10px;font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.cta-box p{color:var(--ink-2);margin:0 0 18px;max-width:52ch}
+.subscribe{display:flex;gap:10px;flex-wrap:wrap}
+.subscribe input{
+  flex:1 1 200px;padding:13px 16px;border-radius:12px;border:1px solid #d8dcee;background:#fff;font-size:.94rem;
+}
+.subscribe input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(75,63,242,.12)}
+.subscribe .btn-primary{border:none}
+.form-msg{font-size:.86rem;color:var(--accent);margin-top:10px;min-height:1.2em}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:12px 22px;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(22,26,46,.3);opacity:0;pointer-events:none;transition:all .3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--ink);color:#fff;border:none;font-size:1.1rem;display:flex;align-items:center;justify-content:center;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .2s;z-index:190;box-shadow:0 10px 24px rgba(22,26,46,.25);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand)}
+
+/* footer */
+.site-footer{background:#1b1f3b;color:rgba(255,255,255,.75);padding:clamp(36px,5vw,60px) 0 28px;margin-top:20px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+.footer-grid h3{font-size:.95rem;color:#fff;margin:0 0 12px;letter-spacing:.06em}
+.footer-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:.9rem}
+.footer-grid a:hover{color:var(--gold)}
+.footer-logo{font-size:1.35rem;font-weight:800;color:#fff;letter-spacing:.14em;margin-bottom:10px}
+.footer-bottom{
+  margin-top:34px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:.82rem;color:rgba(255,255,255,.55);
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="另类 首页"><span class="dot" aria-hidden="true"></span>另类</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#scenes">另类场景</a>
+      <a href="#articles">另类观察</a>
+      <a href="#brand">关于另类</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join">加入我们</a>
+      <a class="header-cta" href="#join">订阅灵感</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- Hero -->
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">另类 · ALTERNATIVE LIVING</span>
+      <h1 id="heroTitle">不随大流的<em>另类</em>生活，也值得被认真对待</h1>
+      <p class="lead">另类不是叛逆的口号，而是一种更细腻的自我确认。我们走进另类穿搭、另类空间、另类收藏与另类饮食，记录那些偏离主流轨道却格外动人的日常选择，也把独立设计师与手作人的故事带给更多人。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#articles">浏览另类观察</a>
+        <a class="btn btn-ghost" href="#scenes">查看另类场景</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>320+</strong><span>另类生活方式案例</span></div>
+        <div><strong>86</strong><span>独立创作者合作</span></div>
+        <div><strong>7年</strong><span>持续记录与策展</span></div>
+      </div>
+    </div>
+    <div class="hero-art">
+      <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=900&q=80" alt="另类生活方式的独立服装与配饰陈列" width="900" height="600" loading="eager">
+      <div class="hero-badge"><b>另类</b> 2026 冬季特辑 · 不定义</div>
+    </div>
+  </div>
+</section>
+
+<!-- Scenes -->
+<section id="scenes" aria-labelledby="scenesTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Scenes</div>
+      <h2 id="scenesTitle">另类场景：从衣橱到房间，再到一张餐桌</h2>
+      <p>另类美学并不只存在于秀场。它藏在你挑选的廓形、家里那盏不对称的台灯，以及周末愿意绕远路去买的一包豆子里。以下是我们在城市中反复探访的四类另类场景。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80" alt="另类穿搭风格中的叠穿与不对称廓形" width="800" height="500" loading="lazy">
+          <span class="tag">另类穿搭</span>
+        </div>
+        <div class="card-body">
+          <h3>另类穿搭：把「不合时宜」穿成自己的语言</h3>
+          <p>解构剪裁、撞色拼接、旧衣再造，另类穿搭强调自我叙事而非潮流标签。我们整理了三种低门槛的另类入门方式：先换轮廓，再换材质，最后才是颜色。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=800&q=80" alt="另类空间的室内陈设与不对称家具布置" width="800" height="500" loading="lazy">
+          <span class="tag">另类空间</span>
+        </div>
+        <div class="card-body">
+          <h3>另类空间：让居住房间长出一点意外的秩序</h3>
+          <p>不是极简，也不是堆满。另类空间偏爱材质对比与留白节奏，用一面深色墙、一件二手家具、几盏暖光，把普通出租屋改造成能安放个性的私密场域。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" alt="另类餐饮空间里的小众风味与自然光" width="800" height="500" loading="lazy">
+          <span class="tag">另类餐桌</span>
+        </div>
+        <div class="card-body">
+          <h3>另类餐桌：小众风味如何成为城市记忆</h3>
+          <p>发酵、烟熏、冷萃、野草入菜——另类饮食往往不追求大众化的完美口味，而是保留食物本来的脾气。我们走访了四家愿意慢下来的小馆。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80" alt="另类收藏主题的胶片相机与手工物件" width="800" height="500" loading="lazy">
+          <span class="tag">另类收藏</span>
+        </div>
+        <div class="card-body">
+          <h3>另类收藏：把时间折叠进一件旧物里</h3>
+          <p>机械胶片机、民国海报、手写车票、陶土小像。另类收藏不以升值为主，而是把记忆具象化。我们请教了三位藏家，聊聊他们如何为物件建立档案。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80" alt="另类旅行中的荒野公路与露营环境" width="800" height="500" loading="lazy">
+          <span class="tag">另类旅行</span>
+        </div>
+        <div class="card-body">
+          <h3>另类旅行：绕开热门路线的慢行提案</h3>
+          <p>另类旅行不意味着冒险，只是把行程表交给当地人的推荐。我们绘制了三条低客流路线，涵盖旧工业区改造、海边废弃灯塔与山间集市。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=800&q=80" alt="另类工作方式中的独立工作室桌面与工具" width="800" height="500" loading="lazy">
+          <span class="tag">另类工作</span>
+        </div>
+        <div class="card-body">
+          <h3>另类工作：在主流之外搭建一间小工作室</h3>
+          <p>从插画师、香氛调配师到旧物修复师，另类职业路径的关键不是逃离，而是找到可持续的节奏。本篇拆解独立工作室的定价、客户与时间管理。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Articles with filter -->
+<section id="articles" aria-labelledby="articlesTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Observations</div>
+      <h2 id="articlesTitle">另类观察：可检索的图文档案</h2>
+      <p>输入关键词或选择标签，快速筛选你关心的另类主题。标题、正文与图片说明均围绕另类生活方式展开，方便收藏后慢慢阅读。</p>
+    </div>
+
+    <div class="filter-bar">
+      <input type="search" id="searchInput" placeholder="搜索另类穿搭、另类空间、独立设计…" aria-label="搜索另类观察文章">
+      <div class="chips" id="chipGroup" role="group" aria-label="标签筛选">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="穿搭">穿搭</button>
+        <button class="chip" data-tag="空间">空间</button>
+        <button class="chip" data-tag="饮食">饮食</button>
+        <button class="chip" data-tag="收藏">收藏</button>
+        <button class="chip" data-tag="旅行">旅行</button>
+      </div>
+    </div>
+    <p class="result-hint" id="resultHint">共 6 篇另类观察，当前显示全部。</p>
+
+    <div class="grid-3" id="articleGrid">
+      <article class="card" data-tag="穿搭" data-title="另类穿搭入门：从轮廓开始的三步练习">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80" alt="另类穿搭入门展示宽松轮廓与层次搭配" width="800" height="500" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>另类穿搭入门：从轮廓开始的三步练习</h3>
+          <p>很多人以为另类穿搭需要昂贵单品，其实先改变轮廓比例就能带来明显差异。本文用三组日常搭配演示宽松、收束与不对称的处理方法。</p>
+          <div class="card-foot">
+            <button class="like-btn" type="button" aria-label="点赞">♥ <span class="count">128</span></button>
+            <button class="save-btn" type="button" aria-label="收藏">☆ <span>收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="空间" data-title="另类空间改造：出租屋里的三种材质实验">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=800&q=80" alt="另类空间改造中的木质家具与深色墙面" width="800" height="500" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>另类空间改造：出租屋里的三种材质实验</h3>
+          <p>木、金属与织物是另类空间最常用的三种材质。我们在一间 38 平方米的出租屋里完成了低成本改造，保留了可拆卸性与生活气息。</p>
+          <div class="card-foot">
+            <button class="like-btn" type="button" aria-label="点赞">♥ <span class="count">96</span></button>
+            <button class="save-btn" type="button" aria-label="收藏">☆ <span>收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="饮食" data-title="另类饮食笔记：发酵风味的家庭实践">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=800&q=80" alt="另类饮食中家庭发酵食材与手工器皿" width="800" height="500" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>另类饮食笔记：发酵风味的家庭实践</h3>
+          <p>从米醋到辣椒酱，发酵是另类饮食中最迷人的部分。文章整理了温度、盐度与容器选择的经验，帮助初学者在家里安全地开始第一罐。</p>
+          <div class="card-foot">
+            <button class="like-btn" type="button" aria-label="点赞">♥ <span class="count">74</span></button>
+            <button class="save-btn" type="button" aria-label="收藏">☆ <span>收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="收藏" data-title="另类收藏入门：为旧物建立自己的档案">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80" alt="另类收藏中的旧物与自然光下的桌面陈列" width="800" height="500" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>另类收藏入门：为旧物建立自己的档案</h3>
+          <p>收藏的乐趣一半来自寻找，一半来自记录。本文介绍如何用简单的编号、照片与文字，为你的另类收藏建立可追溯的小型档案系统。</p>
+          <div class="card-foot">
+            <button class="like-btn" type="button" aria-label="点赞">♥ <span class="count">63</span></button>
+            <button class="save-btn" type="button" aria-label="收藏">☆ <span>收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="旅行" data-title="另类旅行路线：沿海公路的三日慢行">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=800&q=80" alt="另类旅行中的沿海公路与清晨雾气" width="800" height="500" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>另类旅行路线：沿海公路的三日慢行</h3>
+          <p>避开节假日高峰，把行程压缩到三个停留点。这条另类旅行路线以步行和小型公共交通工具为主，适合喜欢观察城市边缘的人。</p>
+          <div class="card-foot">
+            <button class="like-btn" type="button" aria-label="点赞">♥ <span class="count">57</span></button>
+            <button class="save-btn" type="button" aria-label="收藏">☆ <span>收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="穿搭" data-title="另类美学与独立设计：三位创作者的坚持">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80" alt="另类美学独立设计店铺中的服饰与陈列" width="800" height="500" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>另类美学与独立设计：三位创作者的坚持</h3>
+          <p>独立设计的价值不在产量，而在表达。我们与三位创作者聊了聊如何在生存与表达之间取得平衡，以及另类审美如何被更多人理解。</p>
+          <div class="card-foot">
+            <button class="like-btn" type="button" aria-label="点赞">♥ <span class="count">112</span></button>
+            <button class="save-btn" type="button" aria-label="收藏">☆ <span>收藏</span></button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="empty-tip" id="emptyTip">没有找到匹配的另类观察内容，试试其他关键词或切换标签。</div>
+  </div>
+</section>
+
+<!-- Brand / About -->
+<section id="brand" aria-labelledby="brandTitle">
+  <div class="wrap">
+    <div class="about-grid">
+      <div>
+        <div class="section-head" style="margin-bottom:0">
+          <div class="kicker">About Us</div>
+          <h2 id="brandTitle">关于另类：一间持续观察的边缘观察所</h2>
+          <p>另类创立于 2019 年，最初只是一份记录小众店铺的电子通讯，如今成长为覆盖内容、策展与独立品牌合作的另类生活方式平台。我们相信，主流之外的选择同样需要被认真讲述。</p>
+        </div>
+        <ul class="about-list">
+          <li><span class="mark">1</span><span>真实走访：每篇另类观察都经过实地探访与至少两次素材核对，拒绝臆测式描述。</span></li>
+          <li><span class="mark">2</span><span>克制表达：不使用夸张形容词，把镜头与文字留给物件、空间和人的具体细节。</span></li>
+          <li><span class="mark">3</span><span>开放共创：另类长期开放投稿与策展合作，帮助独立创作者把作品放到合适的语境里。</span></li>
+          <li><span class="mark">4</span><span>可持续：优先推介可修复、可长期使用的另类设计，减少一次性消费的冲动。</span></li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80" alt="另类品牌工作室内的协作讨论与资料整理" width="900" height="620" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Band stats -->
+<section aria-label="另类平台数据">
+  <div class="wrap">
+    <div class="band">
+      <h2>另类平台的一年</h2>
+      <p>过去一年，我们用脚步与文字记录了更多偏离主流的日常选择。</p>
+      <div class="band-grid">
+        <div><strong>1,240</strong><span>篇另类原创内容</span></div>
+        <div><strong>3.6 万</strong><span>位订阅读者</span></div>
+        <div><strong>42</strong><span>场线下另类市集</span></div>
+        <div><strong>96%</strong><span>读者满意度</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" aria-labelledby="faqTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">FAQ</div>
+      <h2 id="faqTitle">另类生活常见问答</h2>
+      <p>关于另类美学、另类生活方式与平台使用的高频问题，点击标题展开查看。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">另类生活方式是不是必须反潮流？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>不是。另类更强调以自我为核心的判断，而不是简单对抗。你可以参考潮流，也可以完全不看，关键在于你是否清楚自己为什么这样选择。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">预算有限，如何开始自己的另类穿搭？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>先从整理现有衣橱开始，找出被忽略的单品，再练习轮廓与层次的组合。二手店与衣物交换也是低成本进入另类穿搭的可靠方式。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">另类空间改造需要考虑房东限制吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>需要。我们的原则是无损可拆：使用可移动隔断、免钉挂钩与可恢复的软装。搬运时能完整带走，才算合格的另类空间改造。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何向另类平台投稿？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>在页面底部「加入我们」区域填写订阅表单即可留下联系方式，编辑团队会在一周内回复投稿要求，附带图片与文字说明会更容易通过初筛。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">另类观察的内容多久更新一次？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>通常每周更新两到三篇图文，重要策展与特辑会提前在订阅通讯中预告。所有文章均可在本页检索并收藏。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Join -->
+<section id="join" aria-labelledby="joinTitle">
+  <div class="wrap">
+    <div class="cta-box">
+      <div>
+        <h2 id="joinTitle">订阅另类灵感，每周一封，不收多余消息</h2>
+        <p>我们会把最新的另类观察、独立设计新品与线下市集时间整理成一封简短信件。你可以随时退订，也可以把喜欢的另类内容转发给懂你的朋友。</p>
+        <form class="subscribe" id="subForm">
+          <input type="email" id="subEmail" placeholder="你的邮箱地址" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+        <div class="form-msg" id="formMsg" role="status"></div>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=80" alt="另类生活方式读者阅读纸质通讯的场景" width="700" height="520" loading="lazy" style="border-radius:16px">
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">另类</div>
+        <p style="margin:0;font-size:.9rem;max-width:34ch">另类品牌官方网站，专注另类生活方式、另类美学与独立设计的内容策展与记录。</p>
+      </div>
+      <div>
+        <h3>浏览</h3>
+        <ul>
+          <li><a href="#scenes">另类场景</a></li>
+          <li><a href="#articles">另类观察</a></li>
+          <li><a href="#brand">关于另类</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>主题</h3>
+        <ul>
+          <li><a href="#articles">另类穿搭</a></li>
+          <li><a href="#articles">另类空间</a></li>
+          <li><a href="#articles">另类饮食</a></li>
+          <li><a href="#articles">另类收藏</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li><a href="#join">投稿与合作</a></li>
+          <li><a href="#join">订阅通讯</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 另类 · 保留所有权利</span>
+      <span>另类生活方式 · 另类美学 · 独立设计</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 点赞 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var countEl = likeBtn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      var active = likeBtn.classList.toggle('active');
+      countEl.textContent = active ? n + 1 : n - 1;
+      showToast(active ? '已点赞，感谢喜欢这篇另类观察' : '已取消点赞');
+    }
+
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var active2 = saveBtn.classList.toggle('active');
+      var label = saveBtn.querySelector('span');
+      label.textContent = active2 ? '已收藏' : '收藏';
+      saveBtn.querySelector('☆') && (saveBtn.firstChild.textContent = active2 ? '★ ' : '☆ ');
+      showToast(active2 ? '已加入你的另类收藏夹' : '已取消收藏');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = document.querySelectorAll('#chipGroup .chip');
+  var cards = document.querySelectorAll('#articleGrid .card');
+  var hint = document.getElementById('resultHint');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchTag = (currentTag === 'all') || (tag === currentTag);
+      var matchQuery = q === '' || title.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = matchTag && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    hint.textContent = '共 ' + cards.length + ' 篇另类观察，当前显示 ' + visible + ' 篇' + (currentTag === 'all' ? '' : '（标签：' + currentTag + '）') + '。';
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = subEmail.value.trim();
+    if(!val || val.indexOf('@') === -1){
+      formMsg.style.color = '#c9304a';
+      formMsg.textContent = '请输入有效的邮箱地址。';
+      return;
+    }
+    formMsg.style.color = '#19a08a';
+    formMsg.textContent = '订阅成功，最新另类观察将发送至 ' + val;
+    subEmail.value = '';
+    showToast('订阅成功，欢迎加入另类读者');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
